@@ -1,0 +1,31 @@
+# Local credentials and overrides
+.env
+.env.*
+!/.env
+
+# Historical data and experiment artifacts
+data/
+outputs/*
+!outputs/results/
+outputs/results/*
+!outputs/results/metrics.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual envs / tooling
+.venv/
+venv/
+.uv/
+.pytest_cache/
+.ruff_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
